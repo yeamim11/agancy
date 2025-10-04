@@ -15,10 +15,10 @@ const Navber = ({theme, setTheme}) => {
             <img src={assets.close_icon} className='w-5 absolute right-4 top-4 sm:hidden' onClick={()=>setSidebarOpen (false)} />
 
 
-            <a href="#" className='sm:hover:border-b'>Home</a>
-            <a href="#services" className='sm:hover:border-b'>Services</a>
-            <a href="#our-work" className='sm:hover:border-b'>Our Work</a>
-            <a href="#contact-us" className='sm:hover:border-b'>Contact Us</a>
+            <a onClick={()=> setSidebarOpen(false)} href="#" className='sm:hover:border-b'>Home</a>
+            <a onClick={()=> setSidebarOpen(false)} href="#services" className='sm:hover:border-b'>Services</a>
+            <a onClick={()=> setSidebarOpen(false)} href="#our-work" className='sm:hover:border-b'>Our Work</a>
+            <a onClick={()=> setSidebarOpen(false)} href="#contact-us" className='sm:hover:border-b'>Contact Us</a>
         </div>
 
 
@@ -26,7 +26,7 @@ const Navber = ({theme, setTheme}) => {
 
            
 
-            <a href="#contact-us" className='text-sm max-sm:sm:hidden flex items-center gap-2 bg-primary text-white px-6 py-2 rounded-full cursor-pointer hover:scale-103 transition-all'>
+            <a href="#contact-us" className='text-sm hidden  md:flex items-center gap-2 bg-[#5044E5] text-white px-6 py-2 rounded-full cursor-pointer hover:scale-103 transition-all'>
                 Contact <img src={assets.arrow_icon} width={14} alt="arrow" />
             </a>
 
